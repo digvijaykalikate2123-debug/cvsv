@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing Page</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f9f9f9;
+    }
+    .section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px;
+        gap: 30px;
+    }
+    .blue-section {
+        background-color: #003366;
+        color: white;
+    }
+    .section-text h1 {
+        font-size: 2rem;
+    }
+    .section-text h1 span {
+        color: #4da6ff;
+        text-decoration: underline;
+    }
+    .section-text p {
+        margin: 15px 0;
+        line-height: 1.5;
+        font-size: 1rem;
+    }
+    .btn {
+        background-color: #4da6ff;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 5px;
+        text-decoration: none;
+        display: inline-block;
+    }
+    .image-placeholder {
+        background-color: #b3d9ff;
+        width: 300px;
+        height: 200px;
+        border-radius: 5px;
+    }
+    /* Pricing Section */
+    .pricing-section {
+        text-align: center;
+        padding: 50px 20px;
+    }
+    .pricing-section h2 span {
+        color: #ffcc00;
+    }
+    .pricing-cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 30px;
+    }
+    .card {
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        width: 280px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        text-align: left;
+    }
+    .card h3 {
+        margin-bottom: 10px;
+    }
+    .card .price {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+    .card ul {
+        padding-left: 20px;
+        margin-bottom: 20px;
+    }
+    .card ul li {
+        margin-bottom: 8px;
+    }
+    .highlight {
+        background-color: #003366;
+        color: white;
+    }
+    @media (max-width: 768px) {
+        .section {
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Section 1 -->
+<div class="section blue-section">
+    <div class="section-text">
+        <h1>Use as <span>Extension</span></h1>
+        <p>Use the web clipper extension, available on Chrome and Firefox, to save web pages or take screenshots as notes.</p>
+        <a href="#" class="btn">Let's Go →</a>
+    </div>
+    <div class="image-placeholder"></div>
+</div>
+
+<!-- Section 2 -->
+<div class="section">
+    <div class="image-placeholder"></div>
+    <div class="section-text">
+        <h1>Customise it to <span style="color:#ffcc00;">your needs</span></h1>
+        <p>Customise the app with plugins, custom themes and multiple text editors (Rich Text or Markdown). Or create your own scripts and plugins using the Extension API.</p>
+        <a href="#" class="btn">Let's Go →</a>
+    </div>
+</div>
+
+<!-- Pricing Section -->
+<div class="pricing-section">
+    <h2>Choose <span>Your Plan</span></h2>
+    <p>Whether you want to get organized, keep your personal life on track, or boost workplace productivity, we have the right plan for you.</p>
+    <div class="pricing-cards">
+        <!-- Free Plan -->
+        <div class="card">
+            <h3>Free</h3>
+            <p class="price">$0</p>
+            <ul>
+                <li>Sync unlimited devices</li>
+                <li>10 GB monthly uploads</li>
+                <li>200 MB max. note size</li>
+                <li>Customize Home dashboard</li>
+                <li>Connect primary Google Calendar</li>
+                <li>Add due dates, reminders</li>
+            </ul>
+            <a href="#" class="btn">Get Started</a>
+        </div>
+
+        <!-- Personal Plan -->
+        <div class="card highlight">
+            <h3>Personal</h3>
+            <p class="price">$11.99</p>
+            <ul>
+                <li>Sync unlimited devices</li>
+                <li>10 GB monthly uploads</li>
+                <li>200 MB max. note size</li>
+                <li>Customize Home dashboard</li>
+                <li>Connect primary Google Calendar</li>
+                <li>Add due dates, reminders</li>
+            </ul>
+            <a href="#" class="btn" style="background-color: #4da6ff;">Get Started</a>
+        </div>
+
+        <!-- Organization Plan -->
+        <div class="card">
+            <h3>Organization</h3>
+            <p class="price">$49.99</p>
+            <ul>
+                <li>Sync unlimited devices</li>
+                <li>10 GB monthly uploads</li>
+                <li>200 MB max. note size</li>
+                <li>Customize Home dashboard</li>
+                <li>Connect primary Google Calendar</li>
+                <li>Add due dates, reminders</li>
+            </ul>
+            <a href="#" class="btn">Get Started</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
